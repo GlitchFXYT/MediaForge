@@ -2,3 +2,4 @@
 h1{font-size:clamp(36px,4.25vw,59px)}.summary{max-width:455px}.formats{font-size:clamp(14px,1.4vw,19px);flex-wrap:wrap;gap:18px}.formats span:before{content:"✓";color:#80eddb;margin-right:9px}
 @media(max-width:850px){h1{font-size:clamp(30px,9.75vw,65px)}.switches button{padding:7px 10px}.formats{display:grid;grid-template-columns:auto auto;gap:14px 6px;letter-spacing:0}.formats span:before{margin-right:4px}}
 @media(max-width:380px){.switches button{padding:6px;font-size:13px}.formats{font-size:12px}}
+.windows-note{max-width:420px;margin-top:22px;padding-left:15px;border-left:2px solid #9372d5;font-size:14px;line-height:1.5}.windows-note strong{font-weight:600}.windows-note p{margin:5px 0 7px;color:#bbb8cc}
