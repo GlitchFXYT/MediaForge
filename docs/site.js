@@ -1,4 +1,5 @@
 const captions = {
+ download: 'Preview the video, pick your quality and choose where to save it.',
  trim: 'Set the start and end down to milliseconds.',
  convert: 'Choose your tracks, format and quality.',
  queue: 'Track progress, cancel jobs and retry interrupted work.'
@@ -20,9 +21,9 @@ if (location.protocol === 'https:' && location.hostname === 'glitchfxyt.github.i
  get.href = base + file;
  document.getElementById('sources').href = release + 'tag/v0.8.0';
  document.querySelectorAll('[data-file]').forEach(a => a.href = base + a.dataset.file);
- document.getElementById('state').textContent = 'Release candidate · Review the guide before installing.';
+ document.getElementById('state').textContent = 'Version 0.8.0 · Windows x64 prerelease';
 } else {
  get.href = '../../assets/' + file;
- get.textContent = 'Local installer ↓';
+
  get.download = file;
 }

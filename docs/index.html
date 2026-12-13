@@ -1,36 +1,38 @@
 <!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>MediaForge · Media tools for Windows</title>
-<meta name="description" content="Convert, trim and queue media locally on Windows x64. Free for personal use.">
+<title>MediaForge · YouTube to MP3 &amp; MP4 for Windows</title>
+<meta name="description" content="Save authorized YouTube videos as MP3 or MP4 on Windows. Choose your quality and folder. No ads, pop‑ups or sign‑up.">
 <link rel="icon" href="icon.png"><link rel="stylesheet" href="style.css">
 </head><body>
 <header><a class="brand" href="#top"><img src="icon.png" alt="" width="40" height="40">MediaForge</a>
 <nav><a href="#tour">Tour</a><a href="#help">FAQ</a><a href="PRIVACY.md">Privacy</a></nav></header>
 <main id="top">
 <section class="hero">
-<div><p class="tag"><span></span> Windows x64 &nbsp; / &nbsp; 0.8.0 candidate</p>
-<h1>Your media.<br><em>Your machine.</em></h1>
-<p class="summary">Trim a recording, pull out the audio or convert a whole queue. Local files stay on your PC.</p>
-<a id="get" class="button" href="#install">Get MediaForge <b>↓</b></a>
-<p class="micro">Free for personal use · No ads or account</p></div>
+<div><p class="tag"><span></span> YouTube to MP3 &amp; MP4 &nbsp; / &nbsp; Windows</p>
+<h1>The last converter<br><em>you’ll need.</em></h1>
+<p class="summary">Paste a YouTube link. Save the audio as an MP3 or the video as an MP4, right on your PC. No ads, pop-ups or sign-up.</p>
+<a id="get" class="button" href="#install">Download for Windows <b>↓</b></a>
+<p class="micro">Free for personal use · Windows x64 · 44 MB installer</p></div>
 <div class="demo" id="tour"><div class="switches" aria-label="Preview a tool">
-<button data-img="trim" aria-pressed="true">Trim</button><button data-img="convert" aria-pressed="false">Convert</button><button data-img="queue" aria-pressed="false">Queue</button></div>
-<img id="shot" width="1000" height="640" src="trim.png" alt="Trimmer with start and end timestamps on a sample recording">
-<p id="caption" aria-live="polite">Set the start and end down to milliseconds.</p></div>
+<button data-img="download" aria-pressed="true">Download</button><button data-img="convert" aria-pressed="false">Convert</button><button data-img="trim" aria-pressed="false">Trim</button><button data-img="queue" aria-pressed="false">Queue</button></div>
+<img id="shot" width="1000" height="640" src="download.png" alt="MediaForge Downloader with a sample YouTube link, MP3 quality and destination folder">
+<p id="caption" aria-live="polite">Preview the video, pick your quality and choose where to save it.</p></div>
 </section>
-<section class="formats" aria-label="Supported output formats"><span>MP4</span><span>WebM</span><span>MP3</span><span>M4A</span><span>WAV</span><span>FLAC</span></section>
-<section id="install" class="split"><div><p class="tag">Release 0.8.0</p><h2>Ready for Windows.</h2><p>Queue jobs, clear finished history and compare release versions on demand. Interrupted jobs keep their settings for retry.</p></div>
-<div><h3>Before you install</h3><p>The unsigned installer is about 44 MB. Setup fetches another 164 MB of tools from GitHub and verifies both archives. After setup, local editing works offline.</p>
+<section class="formats" aria-label="Desktop app features"><span>No ads</span><span>No browser extensions</span><span>No account</span><span>No app analytics</span></section>
+<section id="install" class="split"><div><p class="tag">Inside the Windows app</p><h2>One link. Two ways to save.</h2><p>Choose MP3 for audio and set the bitrate. Choose MP4 for video and pick an available resolution. Add another link while the first downloads, then follow both in Queue.</p><p>Already have a file? Trim a clip or convert it to MP3, MP4, WAV, FLAC, M4A or WebM offline.</p></div>
+<div><h3>What you’re downloading</h3><p>The download comes from <a href="https://github.com/GlitchFXYT/MediaForge/releases/tag/v0.8.0">our GitHub release</a>. This 0.8.0 prerelease is unsigned. Setup downloads another 164 MB for FFmpeg, FFprobe and Deno and checks both archives before installing them.</p>
 <p>Check the SHA-256 against a trusted release record. Stop if Windows blocks a file or you see a mismatch.</p>
 <div class="links"><a href="GUIDE.md">Setup guide ↗</a><a data-file="SHA256SUMS.txt" href="../../assets/SHA256SUMS.txt">Checksums ↗</a><a data-file="release.json" href="../../assets/release.json">Version file ↗</a></div>
-<p id="state" class="micro">Local release preview. No public download has been announced.</p></div></section>
-<section class="split" id="help"><div><p class="tag">FAQ</p><h2>Good to know.</h2></div><div>
-<details open><summary>What can I download?</summary><p>Paste an individual YouTube link to preview and save authorized media as MP3 or MP4. Only use content you own or have permission to save. Follow the service terms and respect DRM and access controls.</p></details>
+<p id="state" class="micro">Version 0.8.0 · Windows x64 prerelease</p></div></section>
+<section class="split" id="help"><div><p class="tag">FAQ</p><h2>Before you paste a link.</h2></div><div>
+<details open><summary>Is MediaForge free?</summary><p>Yes, for personal use. You don’t need a subscription, a credit card or a MediaForge account. There’s no browser extension to install.</p></details>
+<details><summary>Which YouTube videos can I save?</summary><p>Use a single video link for content you own or have permission to download. Follow YouTube’s terms. MediaForge doesn’t bypass DRM or access controls, and some formats may be unavailable.</p></details>
+<details><summary>Where does my link go?</summary><p>The app contacts YouTube and its media hosts to fetch the preview and download. MediaForge doesn’t send your link to a separate conversion service. Your PC handles the conversion.</p></details>
 <details><summary>What happens to my files?</summary><p>Conversions and trims run locally and create separate outputs. Your queue records paths and URLs on this PC. Clear history removes finished records and leaves the media alone.</p></details>
-<details><summary>Do I need Python?</summary><p>No. The installer includes the application runtime. It obtains FFmpeg, FFprobe and Deno directly from the publishers’ releases.</p></details>
+
 <details><summary>Can I remove it later?</summary><p>Yes. Close the app, then use Windows Settings → Apps → Installed apps. Local history and personal files are retained.</p></details>
 </div></section>
 </main>
-<footer><span>MediaForge · Windows x64</span><a href="THIRD-PARTY.txt">Third-party notices</a><a id="sources" href="../../assets/">Sources &amp; releases</a></footer>
+<footer><span>MediaForge · YouTube to MP3 &amp; MP4</span><a href="THIRD-PARTY.txt">Third-party notices</a><a id="sources" href="../../assets/">Sources &amp; releases</a></footer>
 <script src="site.js"></script></body></html>
